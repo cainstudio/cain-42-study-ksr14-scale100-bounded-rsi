@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr14-scale100-bounded-rsi-2026-12-02",
+  "seal": "OMEGA-000001620",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T01:39:06Z",
+  "sealed_merkle_root": "62bee4a2e33bd001da7769637b19909253fc890290f8c3f32cf3b248c07086a8",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]
